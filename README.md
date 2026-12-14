@@ -6,7 +6,6 @@ Clon de Trello desarrollado desde cero como proyecto de portfolio. Una aplicaciÃ
 
 https://notis-board.vercel.app/
 
-## ðŸ“¸ Capturas
 
 <!-- pronto -->
 <img width="1919" height="914" alt="task" src="https://github.com/user-attachments/assets/544e0110-738e-42d4-9e6e-02190c1a7ba9" />
